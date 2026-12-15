@@ -1,0 +1,41 @@
+{
+  "syntax_check": "passed",
+  "check_only_exit_code": 0,
+  "check_only_stdout": "Verified: 318 photos, 52152 samples, 179 features; exact paper splits and dependencies.",
+  "data_arrays_exactly_equal_to_source": true,
+  "RF_XGBoost_LightGBM": {
+    "RF": {
+      "records_checked": 30,
+      "fixed_parameter_variants": 1
+    },
+    "XGBoost": {
+      "records_checked": 30,
+      "fixed_parameter_variants": 1
+    },
+    "LightGBM": {
+      "records_checked": 30,
+      "fixed_parameter_variants": 1
+    }
+  },
+  "saved_model_parameters_audit": {
+    "MLP": {
+      "saved_channel_models_checked": 30,
+      "parameters_match": true,
+      "selected_counts_match": true
+    },
+    "CatBoost": {
+      "saved_channel_models_checked": 30,
+      "parameters_match": true,
+      "selected_counts_match": true
+    }
+  },
+  "paper_selected_count_records": 150,
+  "full_training_started": false,
+  "full_end_to_end_rerun_performed": false,
+  "verification_scope": "Syntax, data equality/integrity, exact photo splits, versions, model initialization and source model/configuration audit. No fitting or paper aggregate metrics.",
+  "python": "3.10.22 | packaged by Anaconda, Inc. | (main, Oct 29 2026, 20:28:38) [MSC v.1942 64 bit (AMD64)]",
+  "code_sha256": {
+    "models.py": "f78efa40af06101d74f9e40a8bd45e63331161eeef2f22fea4d37384047a8b2b",
+    "run_experiment.py": "b6ed5a31e479bfd2b864d2677f9a01810540bc3b8d06bfdc1f91a96015e5f677"
+  }
+}
