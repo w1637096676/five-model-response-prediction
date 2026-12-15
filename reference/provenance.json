@@ -1,0 +1,267 @@
+{
+  "source_experiment": "论文修改稿_完整实验/第一阶段_五模型响应预测",
+  "source_data_sha256": "9b34843c213a718214676a43225d3ca7e07dbef66184806717ae70e058a79e45",
+  "source_config_sha256": "a15e52a2ef9ca5a5843f973bf43bbbf4c93d11ef0b5c7417f52920894009130f",
+  "source_data_arrays_equal": true,
+  "fixed_parameters_audit": {
+    "RF": {
+      "records_checked": 30,
+      "fixed_parameter_variants": 1
+    },
+    "XGBoost": {
+      "records_checked": 30,
+      "fixed_parameter_variants": 1
+    },
+    "LightGBM": {
+      "records_checked": 30,
+      "fixed_parameter_variants": 1
+    }
+  },
+  "MLP_source": "MLP_128_128_lr001_L2_005_九折重训",
+  "CatBoost_source": "CatBoost验证RMSE选轮_九折重训",
+  "prior_source_reuse_checks": {
+    "MLP": {
+      "config_hash": "a15e52a2ef9ca5a5843f973bf43bbbf4c93d11ef0b5c7417f52920894009130f",
+      "folds": 10,
+      "rows": 52152,
+      "photos": 318,
+      "checks": [
+        {
+          "Model": "MLP",
+          "Fold": 1,
+          "selected_counts": [
+            19,
+            40,
+            84
+          ],
+          "photos": 32,
+          "prediction_verified": true
+        },
+        {
+          "Model": "MLP",
+          "Fold": 2,
+          "selected_counts": [
+            152,
+            61,
+            144
+          ],
+          "photos": 32,
+          "prediction_verified": true
+        },
+        {
+          "Model": "MLP",
+          "Fold": 3,
+          "selected_counts": [
+            5,
+            40,
+            50
+          ],
+          "photos": 32,
+          "prediction_verified": true
+        },
+        {
+          "Model": "MLP",
+          "Fold": 4,
+          "selected_counts": [
+            64,
+            16,
+            74
+          ],
+          "photos": 32,
+          "prediction_verified": true
+        },
+        {
+          "Model": "MLP",
+          "Fold": 5,
+          "selected_counts": [
+            68,
+            45,
+            19
+          ],
+          "photos": 32,
+          "prediction_verified": true
+        },
+        {
+          "Model": "MLP",
+          "Fold": 6,
+          "selected_counts": [
+            20,
+            107,
+            62
+          ],
+          "photos": 32,
+          "prediction_verified": true
+        },
+        {
+          "Model": "MLP",
+          "Fold": 7,
+          "selected_counts": [
+            8,
+            79,
+            14
+          ],
+          "photos": 32,
+          "prediction_verified": true
+        },
+        {
+          "Model": "MLP",
+          "Fold": 8,
+          "selected_counts": [
+            70,
+            20,
+            18
+          ],
+          "photos": 32,
+          "prediction_verified": true
+        },
+        {
+          "Model": "MLP",
+          "Fold": 9,
+          "selected_counts": [
+            67,
+            53,
+            152
+          ],
+          "photos": 31,
+          "prediction_verified": true
+        },
+        {
+          "Model": "MLP",
+          "Fold": 10,
+          "selected_counts": [
+            56,
+            22,
+            9
+          ],
+          "photos": 31,
+          "prediction_verified": true
+        }
+      ],
+      "time": "2026-12-11T19:24:50.093140+08:00"
+    },
+    "CatBoost": {
+      "config_hash": "a15e52a2ef9ca5a5843f973bf43bbbf4c93d11ef0b5c7417f52920894009130f",
+      "folds": 10,
+      "rows": 52152,
+      "photos": 318,
+      "checks": [
+        {
+          "Model": "CatBoost",
+          "Fold": 1,
+          "selected_counts": [
+            1061,
+            840,
+            731
+          ],
+          "photos": 32,
+          "prediction_verified": true
+        },
+        {
+          "Model": "CatBoost",
+          "Fold": 2,
+          "selected_counts": [
+            1960,
+            2000,
+            1987
+          ],
+          "photos": 32,
+          "prediction_verified": true
+        },
+        {
+          "Model": "CatBoost",
+          "Fold": 3,
+          "selected_counts": [
+            1996,
+            2000,
+            1999
+          ],
+          "photos": 32,
+          "prediction_verified": true
+        },
+        {
+          "Model": "CatBoost",
+          "Fold": 4,
+          "selected_counts": [
+            2000,
+            1941,
+            2000
+          ],
+          "photos": 32,
+          "prediction_verified": true
+        },
+        {
+          "Model": "CatBoost",
+          "Fold": 5,
+          "selected_counts": [
+            1999,
+            1487,
+            1105
+          ],
+          "photos": 32,
+          "prediction_verified": true
+        },
+        {
+          "Model": "CatBoost",
+          "Fold": 6,
+          "selected_counts": [
+            1999,
+            2000,
+            1995
+          ],
+          "photos": 32,
+          "prediction_verified": true
+        },
+        {
+          "Model": "CatBoost",
+          "Fold": 7,
+          "selected_counts": [
+            2000,
+            2000,
+            1988
+          ],
+          "photos": 32,
+          "prediction_verified": true
+        },
+        {
+          "Model": "CatBoost",
+          "Fold": 8,
+          "selected_counts": [
+            2000,
+            2000,
+            2000
+          ],
+          "photos": 32,
+          "prediction_verified": true
+        },
+        {
+          "Model": "CatBoost",
+          "Fold": 9,
+          "selected_counts": [
+            2000,
+            1999,
+            2000
+          ],
+          "photos": 31,
+          "prediction_verified": true
+        },
+        {
+          "Model": "CatBoost",
+          "Fold": 10,
+          "selected_counts": [
+            2000,
+            2000,
+            2000
+          ],
+          "photos": 31,
+          "prediction_verified": true
+        }
+      ],
+      "time": "2026-12-11T19:25:08.158981+08:00"
+    }
+  },
+  "verification_python": "3.10.22",
+  "scipy_version_note": "Read from the currently retained ML environment; the original phase-one environment record did not include scipy.",
+  "scope": "Response prediction from prepared features to OOF predictions only.",
+  "full_clean_rerun_performed": false,
+  "selection_history": "The MLP configuration was specified after inspection of earlier outer-OOF parameter experiments. This package reproduces that fixed configuration; it does not establish untouched outer-test hyperparameter selection."
+}
